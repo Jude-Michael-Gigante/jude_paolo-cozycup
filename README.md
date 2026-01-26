@@ -54,3 +54,25 @@ The contact area with opening hours, address, and social links.
        alt="GitHub"
        width="32">
 </a>
+
+
+<img src="https://avatars.githubusercontent.com/u/212861997?s=400&u=49916cc9431c6aac9e80f092c037050b1a97e0b8&v=4"
+     width="150"
+     style="border-radius: 50%;"
+     alt="Your Name">
+
+Name: Jude Gigante  
+Email: 202380011@psu.palawan.edu.ph  
+
+<a href="https://www.facebook.com/Jxde.Ryz">
+  <img src="img/Facebook.png"
+       alt="Facebook"
+       width="32"
+       style="margin-right: 8px;">
+</a>
+
+<a href="hhttps://github.com/Jude-Michael-Gigante">
+  <img src="img/Github.png"
+       alt="GitHub"
+       width="32">
+</a>
