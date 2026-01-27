@@ -3,47 +3,201 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="css/styles.css">
     <title>CozyCup Café</title>
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
     <header>
-        <nav>
-            <div class="logo">
-                <img src="img/logo.png" alt="CozyCup Café Logo">
-            </div>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#menu">Menu</a></li>
-                <li><a href="#about">About Us</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <img src="img/logo.png" alt="CozyCup Café Logo">
+                    <div class="logo-text">CozyCup Café</div>
+                </div>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <section id="home" class="hero">
-        <h1>Welcome to CozyCup Café</h1>
-        <p>Discover Your Perfect Brew</p>
-        <a href="#menu" class="cta-button">Explore Menu</a>
-    </section>
+    <main>
+        <!-- Hero -->
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Welcome to CozyCup Café</h1>
+                    <p>Slow down, sip, and savour the rich aroma of freshly brewed coffee in a warm, welcoming space.</p>
+                    <a href="#menu" class="btn btn-primary">Explore Menu</a>
+                    <a href="#about" class="btn btn-outline">Our Story</a>
+                </div>
+            </div>
+        </section>
 
-    <section id="menu" class="menu">
-        <h2>Our Menu</h2>
-        <!-- Add menu items here -->
-    </section>
+        <!-- Menu -->
+        <section id="menu" class="menu section">
+            <div class="container">
+                <h2 class="section-title">Our Menu</h2>
+                <p class="section-subtitle">
+                    From bold espressos to creamy lattes and freshly baked pastries, there’s a perfect pairing waiting for you.
+                </p>
 
-    <section id="about" class="about">
-        <h2>About Us</h2>
-        <p>Discover the story behind CozyCup Café...</p>
-    </section>
+                <div class="menu-grid">
+                    <article class="menu-item">
+                        <span class="menu-tag">Signature</span>
+                        <h3 class="menu-item-title">Cozy Cappuccino</h3>
+                        <p class="menu-item-desc">
+                            A rich double shot of espresso topped with velvety steamed milk and a hint of cocoa.
+                        </p>
+                        <div class="menu-item-footer">
+                            <span class="menu-price">$4.50</span>
+                            <span class="menu-label">Hot / Iced</span>
+                        </div>
+                    </article>
 
-    <section id="contact" class="contact">
-        <h2>Contact Us</h2>
-        <p>Have questions or feedback? Reach out to us...</p>
-    </section>
+                    <article class="menu-item">
+                        <span class="menu-tag">House Blend</span>
+                        <h3 class="menu-item-title">Caramel Latte</h3>
+                        <p class="menu-item-desc">
+                            Smooth espresso blended with caramel syrup and milk, finished with a light foam.
+                        </p>
+                        <div class="menu-item-footer">
+                            <span class="menu-price">$4.90</span>
+                            <span class="menu-label">Popular</span>
+                        </div>
+                    </article>
+
+                    <article class="menu-item">
+                        <span class="menu-tag">Seasonal</span>
+                        <h3 class="menu-item-title">Spiced Mocha</h3>
+                        <p class="menu-item-desc">
+                            Dark chocolate, espresso, and a touch of cinnamon & nutmeg — cozy in every sip.
+                        </p>
+                        <div class="menu-item-footer">
+                            <span class="menu-price">$5.20</span>
+                            <span class="menu-label">Limited</span>
+                        </div>
+                    </article>
+
+                    <article class="menu-item">
+                        <span class="menu-tag">Bakery</span>
+                        <h3 class="menu-item-title">Butter Croissant</h3>
+                        <p class="menu-item-desc">
+                            Flaky, buttery, and baked fresh every morning — a classic café favorite.
+                        </p>
+                        <div class="menu-item-footer">
+                            <span class="menu-price">$2.80</span>
+                            <span class="menu-label">Fresh Daily</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="about section">
+            <div class="container">
+                <h2 class="section-title">About Us</h2>
+                <p class="section-subtitle">
+                    CozyCup Café is a neighborhood spot built around simple pleasures: good coffee, good pastries,
+                    and good company.
+                </p>
+
+                <div class="about-inner">
+                    <div class="about-text">
+                        <h3>A warm space for coffee lovers.</h3>
+                        <p>
+                            From the moment you walk in, you’re greeted by the aroma of freshly ground beans
+                            and the gentle hum of conversation. We source our coffee from sustainable farms
+                            and roast in small batches to bring out the best flavors.
+                        </p>
+                        <p>
+                            Whether you’re working, catching up with a friend, or just taking a quiet moment
+                            for yourself, CozyCup is designed to feel like a second living room—just with
+                            much better coffee.
+                        </p>
+
+                        <div class="about-highlights">
+                            <div class="about-pill">
+                                Freshly Roasted
+                                <span>Beans delivered weekly</span>
+                            </div>
+                            <div class="about-pill">
+                                Crafted with Care
+                                <span>Baristas you can talk to</span>
+                            </div>
+                            <div class="about-pill">
+                                Local & Cozy
+                                <span>Designed for slow moments</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-image-wrap">
+                        <!-- Replace with your own café image -->
+                        <div class="about-image-main">
+                            <img src="img/about.jpg" alt="Interior of CozyCup Café with warm lighting and seating">
+                        </div>
+                        <div class="about-badge">
+                            Brewing smiles since 2023 ☕
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="contact section">
+            <div class="container">
+                <h2 class="section-title">Contact Us</h2>
+                <p class="section-subtitle">
+                    Have questions, feedback, or want to host an event at CozyCup? We’d love to hear from you.
+                </p>
+
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <p>
+                            Drop us a message using the form, or reach out directly via phone or email.
+                            You’re always welcome to stop by and say hello in person.
+                        </p>
+
+                        <ul class="contact-info-list">
+                            <li><strong>Address:</strong> 123 Brew Lane, Coffeeville</li>
+                            <li><strong>Phone:</strong> (555) 123‑4567</li>
+                            <li><strong>Email:</strong> hello@cozycupcafe.com</li>
+                            <li><strong>Hours:</strong> Mon–Sun, 7:00 AM – 8:00 PM</li>
+                        </ul>
+                    </div>
+
+                    <form class="contact-form" action="#" method="post">
+                        <label for="name">Name</label>
+                        <input id="name" name="name" type="text" placeholder="Your name" required>
+
+                        <label for="email">Email</label>
+                        <input id="email" name="email" type="email" placeholder="you@example.com" required>
+
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" placeholder="Tell us how we can help..." required></textarea>
+
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
 
     <footer>
-        <p>&copy; 2023 CozyCup Café. All rights reserved.</p>
+        <div class="container footer-inner">
+            <p>&copy; 2023 CozyCup Café. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#home">Back to top</a>
+                <a href="#menu">Menu</a>
+                <a href="#contact">Visit / Contact</a>
+            </div>
+        </div>
     </footer>
 </body>
 </html>
